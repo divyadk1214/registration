@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Registration Form</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="box"><h1>Student Registration Form</h1>
+<form id="regForm" method="POST" action="submit.php" novalidate>
+<label for="fullname">Full Name</label><input type="text" id="fullname" name="fullname"><span class="err"></span>
+<label for="email">Email</label><input type="email" id="email" name="email"><span class="err"></span>
+<label for="phone">Mobile Number</label><input type="tel" id="phone" name="phone" maxlength="10"><span class="err"></span>
+<label for="dob">Date of Birth</label><input type="date" id="dob" name="dob"><span class="err"></span>
+<label>Gender</label><div class="row">
+<label><input type="radio" name="gender" value="Female"> Female</label>
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Other"> Other</label></div>
+<span class="err" id="gErr">Please select a gender.</span>
+<label for="course">Course</label><select id="course" name="course"><option value="">-- Select --</option>
+<option>CSE</option><option>ISE</option><option>ECE</option><option>EEE</option><option>Mechanical</option><option>Civil</option></select><span class="err"></span>
+<label>Interests</label><div class="row">
+<label><input type="checkbox" name="interests[]" value="Web Development"> Web Development</label>
+<label><input type="checkbox" name="interests[]" value="AI/ML"> AI/ML</label>
+<label><input type="checkbox" name="interests[]" value="IoT"> IoT</label>
+<label><input type="checkbox" name="interests[]" value="Cyber Security"> Cyber Security</label></div>
+<label for="address">Address</label><textarea id="address" name="address" rows="3"></textarea><span class="err"></span>
+<button type="submit">Register</button></form></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="script.js"></script></body></html>
